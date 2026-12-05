@@ -1,0 +1,68 @@
+{
+  "note": "'expected' is the expectation from the project brief. It is used ONLY by tests/live_check.py to flag disagreements; it is never shown in the app or used to produce a verdict.",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "India's total telephone subscriber base reached 1,374.69 million at the end of October 2026, according to TRAI data.",
+      "expected": "True",
+      "reference": "https://www.trai.gov.in/",
+      "checked_by_author": "Consistent with TRAI's October 2026 release as reported by Zee Business, Business Upturn, Hindusthan Samachar and others (1,374.69 M; +0.49%)."
+    },
+    {
+      "id": 2,
+      "claim": "India's total internet subscriber base increased from 1,114.17 million in June 2026 to 1,133.54 million in September 2026.",
+      "expected": "True",
+      "reference": "https://www.pib.gov.in/",
+      "checked_by_author": "Matches TRAI's quarterly Performance Indicator Report (QPIR, quarter ending Sep 2026): https://www.trai.gov.in/sites/default/files/2026-12/QPIR_01122026.pdf (the real source is TRAI, not PIB)."
+    },
+    {
+      "id": 3,
+      "claim": "India's total telephone subscriber base reached 1,174.69 million at the end of October 2026, according to TRAI.",
+      "expected": "False",
+      "reference": "https://www.trai.gov.in/",
+      "checked_by_author": "TRAI figure is 1,374.69 M, so 1,174.69 M is wrong."
+    },
+    {
+      "id": 4,
+      "claim": "India's total internet subscriber base decreased from 1,133.54 million in June 2026 to 1,114.17 million in September 2026.",
+      "expected": "False",
+      "reference": "https://www.pib.gov.in/",
+      "checked_by_author": "TRAI QPIR: June 2026 = 1,114.17 M, Sep 2026 = 1,133.54 M (an increase of 1.74%); the claim reverses the numbers."
+    },
+    {
+      "id": 5,
+      "claim": "India had 1,374.69 million telephone subscribers at the end of October 2026, and the total subscriber base grew by 1.49 percent during that month.",
+      "expected": "Partially True",
+      "reference": "https://www.trai.gov.in/",
+      "checked_by_author": "Subscriber figure correct; overall monthly growth was 0.49%. The brief's note that 1.49% is the rural-wireline rate was NOT confirmed by the author's search (total wireline grew 0.89%)."
+    },
+    {
+      "id": 6,
+      "claim": "India had 1,114.01 million broadband subscribers in October 2026, and all of them were ordinary individual mobile broadband connections.",
+      "expected": "Partially True",
+      "reference": "https://www.pib.gov.in/",
+      "checked_by_author": "1,114.01 M is TRAI's broadband total including M2M connections; mobile wireless is 1,044.76 M and fixed wired 49.28 M, so 'all ordinary individual mobile' is wrong."
+    },
+    {
+      "id": 7,
+      "claim": "The Telangana government announced on December 3, 2026, that every engineering student in the state would receive a free AI-powered laptop.",
+      "expected": "Unverified",
+      "reference": "https://www.pib.gov.in/",
+      "checked_by_author": "No report of this specific announcement found. Related items exist (Tamil Nadu's Vetri laptop scheme; a June 2026 Telangana laptop item for BC Gurukul students), so a verifier may find loosely related evidence."
+    },
+    {
+      "id": 8,
+      "claim": "The Central Government approved a new quantum computing research centre in Warangal on December 2, 2026.",
+      "expected": "Unverified",
+      "reference": "https://dst.gov.in/",
+      "checked_by_author": "Not searched by the author."
+    },
+    {
+      "id": 9,
+      "claim": "The RBI announced on December 3, 2026, that all Indian bank customers would receive an additional ₹10,000 in their savings accounts.",
+      "expected": "Unverified",
+      "reference": "https://www.rbi.org.in/",
+      "checked_by_author": "No such announcement found. PIB Fact Check regularly debunks fake RBI claims, so a verifier may legitimately return False if it finds such debunks."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+streamlit>=1.50
+requests
+beautifulsoup4
+numpy
+sentence-transformers
+faiss-cpu
